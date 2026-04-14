@@ -1,0 +1,18 @@
+[project]
+name = "enpm673-project3-panorama"
+version = "0.1.0"
+description = "ENPM673 Project 3 panorama stitching notebook"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyterlab>=4.3.0",
+    "notebook>=7.3.0",
+    "ipykernel>=6.29.0",
+    "numpy>=2.0.0",
+    "matplotlib>=3.9.0",
+    "opencv-contrib-python>=4.10.0",
+    "pillow>=11.0.0",
+]
+
+[tool.uv]
+package = false
